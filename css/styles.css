@@ -1,78 +1,22 @@
-:root {
-    --bg-color: #ffffff;
-    --text-color: #000000;
-    --navbar-bg: #f8f9fa;
-    --navbar-text: #000000;
-    --card-bg: #ffffff;
-    --footer-bg: #343a40;
-    --link-color: #007bff;
-}
-
 body.dark {
-    --bg-color: #121212;
-    --text-color: #ffffff;
-    --navbar-bg: #333333;
-    --navbar-text: #ffffff;
-    --card-bg: #1e1e1e;
-    --footer-bg: #1a1a1a;
-    --link-color: #add8e6;
+    background-color: #121212;
+    color: #ffffff;
 }
 
-body {
-    background-color: var(--bg-color);
-    color: var(--text-color);
-    transition: background-color 0.3s, color 0.3s;
+body.dark nav {
+    background-color: #333333;
 }
 
-.navbar {
-    background-color: var(--navbar-bg) !important;
+body.dark button {
+    border-color: #ffffff;
+    color: #ffffff;
 }
 
-.navbar-brand, .navbar-nav .nav-link {
-    color: var(--navbar-text) !important;
+body.dark button:hover {
+    background-color: #ffffff;
+    color: #121212;
 }
 
-.btn-outline-secondary {
-    border-color: var(--text-color);
-    color: var(--text-color);
-}
-
-.btn-outline-secondary:hover {
-    background-color: var(--text-color);
-    color: var(--bg-color);
-}
-
-.card {
-    background-color: var(--card-bg);
-    border-color: var(--card-bg);
-    color: var(--text-color);
-}
-
-.card-body {
-    color: var(--text-color);
-}
-
-.card-title {
-    color: var(--text-color);
-}
-
-footer {
-    background-color: var(--footer-bg);
-    color: var(--text-color);
-}
-
-a {
-    color: var(--link-color);
-}
-
-a:hover {
-    color: var(--link-color);
-}
-
-header.bg-primary {
-    background: linear-gradient(135deg, #007bff, #0056b3) !important;
-}
-
-body.dark header.bg-primary {
-    background: linear-gradient(135deg, #0056b3, #003d82) !important;
+body.dark footer {
+    background-color: #1a1a1a;
 }
